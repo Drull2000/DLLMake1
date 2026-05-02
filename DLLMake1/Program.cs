@@ -1,85 +1,43 @@
+using DLLMake1_1;
 using System;
 
-namespace DLLMake1_1 {
-   
-        public class Info
+
+
+namespace DLLMake1 { 
+internal class Program
     {
-        public static void ShowMessage()
+        static void Main()
         {
-            Console.WriteLine("это сообщ из DLL");
+            Info.ShowMessage();
         }
     }
 }
 
 // 2.
-//    public class mathvytile
+// 
+//class Program
 //{
-//    public static long faki(int n)
+//    static void Main()
 //    {
-//        long resyl = 1;
-
-//        for (int i = 1; i <= n; i++)
-//            resyl *= i;
-
-//        return resyl;
-//    }
-
-//    public static bool ronaldoprime(int n)
-//    {
-//        if (n < 2) return false;
-
-//        for (int i = 2; i <= Math.Sqrt(n); i++)
-//            if (n % i == 0)
-//                return false;
-
-//        return true;
-//    }
-
-//    public static bool isda(int n)
-//    {
-//        return n % 2 == 0;
-//    }
-
-//    public static bool isnet(int n)
-//    {
-//        return n % 2 != 0;
+//        Console.WriteLine(mathvytile.faki(5));
+//        Console.WriteLine(mathvytile.ronaldoprime(7));
+//        Console.WriteLine(mathvytile.isda(10));
+//        Console.WriteLine(mathvytile.isnet(9));
 //    }
 //}
-//}
+
 
 // 3.
-//public class fraka
+//class Program
 //{
-//    public int neme { get; set; }
-//    public int dema { get; set; }
-
-//    public fraka(int nem, int den)
+//    static void Main()
 //    {
-//        neme = nem;
-//        dema = den == 0 ? 1 : den;
-//    }
+//        fraka f1 = new fraka(1, 2);
+//        fraka f2 = new fraka(3, 4);
 
-//    public double dvoiyna()
-//    {
-//        return (double)neme / dema;
-//    }
+//        fraka sum = f1.Add(f2);
 
-//    public fraka Add(fraka drygie)
-//    {
-//        int num = neme * drygie.dema + drygie.neme * dema;
-//        int den = dema * drygie.dema;
-//        return new fraka(num, den);
-//    }
-
-//    public fraka sub5(fraka drygie)
-//    {
-//        int num = neme * drygie.dema - drygie.neme * dema;
-//        int den = dema * drygie.dema;
-//        return new fraka(num, den);
-//    }
-
-//    public override string ToString()
-//    {
-//        return $"{neme}/{dema}";
+//        Console.WriteLine($"сума: {sum}");
+//        Console.WriteLine($"как число: {sum.dvoiyna()}");
 //    }
 //}
